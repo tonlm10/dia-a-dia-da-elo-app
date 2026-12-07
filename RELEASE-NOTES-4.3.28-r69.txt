@@ -1,0 +1,13 @@
+Dia a Dia da Elo — versão 4.3.28, revisão de cache r69
+
+Correções
+- Identificada e corrigida a causa dos menus cortados: o layout aplicava overflow:hidden a todos os painéis, impedindo rolar o conteúdo.
+- Todos os painéis agora aceitam rolagem vertical por toque; os cabeçalhos permanecem visíveis.
+- Mantida a navegação horizontal interna de abas e o catálogo de jogos continua rolável.
+- Cache PWA atualizado para r69 para substituir o estilo em instalações já existentes.
+- Corrigida a anotação da versão para voltar a descrever o álbum com 150 figurinhas.
+- Acrescentado teste de regressão para rolagem dos painéis e destinos da navegação inferior.
+
+Verificação
+- Resultado final da suíte automatizada registrado em TESTES-REALIZADOS.txt.
+- A validação em celulares Android e iPhone reais deve ser feita antes de uma publicação ampla.

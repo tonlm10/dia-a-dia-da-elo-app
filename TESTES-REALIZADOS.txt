@@ -1,6 +1,6 @@
-DIA A DIA DA ELO 4.3.28 — REVISÃO DO CATÁLOGO DE JOGOS (CACHE r68)
+DIA A DIA DA ELO 4.3.28 — CORREÇÃO DA ROLAGEM DOS MENUS (CACHE r69)
 
-- Suíte automatizada do pacote recebido: 47 testes aprovados.
-- Novo teste de regressão para a rolagem vertical do catálogo: 1 teste aprovado.
-- Cache PWA r68, stylesheet do layout e inclusão nos recursos offline verificados.
-- A validação final em aparelhos Android e iPhone reais continua recomendada.
+- Suíte automatizada do pacote corrigido: 50 verificações aprovadas.
+- Incluídos testes de regressão para rolagem de todos os painéis e destinos da navegação inferior.
+- Cache PWA r69 e inclusão do estilo de layout nos recursos offline verificados.
+- A validação visual em aparelhos Android e iPhone reais ainda não foi realizada.

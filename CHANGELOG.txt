@@ -1,9 +1,10 @@
-# Correção de rolagem do catálogo — Dia a Dia da Elo (v4.3.28-r68)
+# Correção da rolagem dos menus — Dia a Dia da Elo (v4.3.28-r69)
 
-- Corrigido o catálogo de jogos, que ficava cortado pela moldura fixa e não permitia alcançar todos os jogos por rolagem.
-- Rolagem vertical habilitada por toque e gesto, restrita ao painel de jogos; o cabeçalho permanece visível.
-- Service worker atualizado para o cache r68 para entregar o CSS corrigido e renovar o cache instalado.
-- Adicionado teste de regressão para a rolagem e mantidas as verificações existentes do app.
+- Causa identificada: uma regra global de layout aplicava overflow:hidden a quase todos os painéis, cortando o conteúdo ao abrir os menus.
+- Rolagem vertical por toque habilitada nos painéis; títulos e cabeçalhos permanecem visíveis durante a navegação.
+- Catálogo de jogos e rolagens horizontais internas preservados.
+- Service worker atualizado para o cache r69 para substituir o estilo antigo também em instalações existentes.
+- Incluído teste de regressão dos painéis e da navegação; corrigida referência desatualizada às 150 figurinhas.
 
 # Relatório de Atualização — Dia a Dia da Elo (v4.3.27-r66)
 Data: 21/11/2026

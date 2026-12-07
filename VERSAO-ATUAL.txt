@@ -1,3 +1,3 @@
-Dia a Dia da Elo — 4.3.28 (cache PWA r68)
+Dia a Dia da Elo — 4.3.28 (cache PWA r69)
 
-Correção do catálogo de jogos: rolagem vertical funcional em paisagem, cabeçalho fixo e navegação por toque. A suíte também ganhou teste de regressão dedicado. O resumo está em RELEASE-NOTES-4.3.28-r68.txt.
+Correção dos painéis: todos os menus e telas de conteúdo agora permitem rolagem vertical por toque, sem esconder o cabeçalho. O catálogo de jogos continua com rolagem própria. O álbum mantém as 150 figurinhas. O resumo está em RELEASE-NOTES-4.3.28-r69.txt.

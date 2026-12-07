@@ -8,7 +8,7 @@ const read = name => fs.readFileSync(path.join(root, name), 'utf8');
 
 test('versão, service worker e cache usam um único identificador', () => {
   assert.ok(read('version.js').includes('4.3.28'));
-  assert.ok(read('sw.js').includes('elo-official-4.3.28-r68'));
+  assert.ok(read('sw.js').includes('elo-official-4.3.28-r69'));
   assert.ok(read('index.html').includes('elo_client_repaired_4.3.28-r67'));
   assert.ok(read('completion.js').includes('game-rework.js?v=4.3.28'));
 });

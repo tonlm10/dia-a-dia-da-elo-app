@@ -5,7 +5,8 @@
   #appContainer>header { flex:0 0 40px!important; min-height:40px!important; }
   #appContainer>nav { flex:0 0 44px!important; }
   #appContainer>.panel { display:none; }
-  #appContainer>.panel.active { display:flex!important; flex:1 1 auto!important; flex-direction:column!important; min-width:0!important; min-height:0!important; width:100%!important; height:auto!important; max-height:none!important; margin:0 auto!important; padding:5px 10px 50px!important; overflow:hidden!important; overscroll-behavior:none; }
+  #appContainer>.panel.active { display:flex!important; flex:1 1 auto!important; flex-direction:column!important; min-width:0!important; min-height:0!important; width:100%!important; height:auto!important; max-height:none!important; margin:0 auto!important; padding:5px 10px 50px!important; overflow-x:hidden!important; overflow-y:auto!important; -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain; }
+  #appContainer>.panel.active>:is(.topTitle,.csTop,.pzTop) { position:sticky!important; top:0; z-index:30; flex:0 0 auto; background:rgba(255,250,255,.97); }
   #homePanel.active { display:block!important; }
   #watchPanel.active { display:block!important; overflow-x:hidden!important; overflow-y:auto!important; -webkit-overflow-scrolling:touch; overscroll-behavior-y:contain; touch-action:pan-y; }
   #watchPanel .topTitle { position:sticky; top:0; z-index:15; background:rgba(255,250,255,.97); }
