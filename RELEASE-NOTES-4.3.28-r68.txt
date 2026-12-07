@@ -1,0 +1,12 @@
+Dia a Dia da Elo — versão 4.3.28, revisão de cache r68
+
+Correções
+- O catálogo de jogos agora rola verticalmente dentro da moldura fixa em modo paisagem, permitindo alcançar todos os jogos.
+- O cabeçalho do catálogo permanece visível durante a navegação.
+- O gesto vertical é preservado para toque; o restante da navegação do app continua com moldura fixa.
+- O service worker passa ao cache r68 para substituir os estilos antigos também em instalações já existentes.
+- Incluído teste de regressão para a rolagem do catálogo.
+
+Verificação
+- O resumo das verificações executadas para esta revisão está em TESTES-REALIZADOS.txt.
+- Ainda é recomendável validar em celulares Android e iPhone reais antes de uma publicação ampla.

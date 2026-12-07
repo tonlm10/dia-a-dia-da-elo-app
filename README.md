@@ -1,4 +1,4 @@
-# Dia a Dia da Elo — versão 4.3.27
+# Dia a Dia da Elo — versão 4.3.28 (cache r68)
 
 Aplicativo infantil instalável (PWA), em HTML/CSS/JavaScript. O uso é em paisagem; em retrato, o app pede que o aparelho seja virado. Perfis e progresso ficam armazenados no aparelho. O Cinema incorpora vídeos do YouTube e exige conexão; atividades locais disponíveis no cache podem funcionar sem internet.
 
@@ -9,6 +9,7 @@ Aplicativo infantil instalável (PWA), em HTML/CSS/JavaScript. O uso é em paisa
 - Resumo semanal armazenado localmente e estimativa de uso ativo.
 - Preparação de recursos estáticos para uso offline; vídeos continuam online.
 - Missão opcional de descoberta, sem recompensa por assistir a vídeos e sem sequência diária.
+- Catálogo de jogos com rolagem vertical na tela deitada, sem perder o cabeçalho durante a navegação.
 
 ## Testes
 

@@ -223,3 +223,26 @@
 @media (prefers-reduced-motion:reduce) {
   #gameModal *,#eloCareGames *,#createPanel * { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition:none!important; }
 }
+
+/* Catálogo de jogos: rolagem vertical dentro da moldura fixa em paisagem. */
+@media screen and (orientation:landscape) {
+  #appContainer > #playPanel.active {
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+  }
+  #appContainer > #playPanel.active > .topTitle {
+    position: sticky;
+    top: 0;
+    z-index: 25;
+    flex: 0 0 auto;
+    background: rgba(255,250,255,.97);
+  }
+  #appContainer > #playPanel.active > .card {
+    flex: 0 0 auto;
+    min-height: min-content;
+    overflow: visible;
+  }
+}

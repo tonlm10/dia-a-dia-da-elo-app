@@ -1,4 +1,4 @@
-DIA A DIA DA ELO — versão 4.3.27
+DIA A DIA DA ELO — versão 4.3.28 (cache r68)
 
 Este ZIP contém o app na raiz. Para publicar pelo workflow existente, envie-o ao repositório como `app-upload.zip` e confirme o commit. Isso requer autenticação GitHub; não foi possível publicar por esta conversa.
 
@@ -8,7 +8,7 @@ Novidades desta versão:
 - Missão de Descoberta gratuita, sem obrigação de retorno diário; removido o presente diário.
 - Bichinho não desaparece durante pausas; progresso de estados antigos é recuperado localmente.
 - Relatório semanal e tempo de uso ativo aproximado, guardados no aparelho.
-- Abas para Área dos Pais e Conquistas, grade de jogos adaptável e feedback de aprendizagem mais encorajador.
+- Abas para Área dos Pais e Conquistas, grade de jogos adaptável com rolagem vertical corrigida e feedback de aprendizagem mais encorajador.
 - Fontes locais, PIN na importação 3D, áreas táteis ampliadas, acessibilidade e preparação offline preservados.
 
 Validação automatizada: execute `node --test tests/*.test.cjs`. Os testes não substituem testes em Android/iPhone. A refatoração completa do app.js e a limpeza ampla do CSS continuam pendentes de revisão técnica.

@@ -1,7 +1,6 @@
-DIA A DIA DA ELO 4.3.27 — VALIDAÇÃO DA CORREÇÃO
+DIA A DIA DA ELO 4.3.28 — REVISÃO DO CATÁLOGO DE JOGOS (CACHE r68)
 
-- Versão da página, scripts, service worker e cache conferidos em conjunto.
-- Recuperação de cache antigo: limpeza coordenada e recarga única quando há conexão, sem apagar o progresso local.
-- PWA configurado para paisagem; retrato bloqueado também durante Histórias.
-- Testes automatizados executados com `node --test tests/*.test.cjs`.
-- Navegação verificada em Chromium simulado; teste em Android/iPhone reais ainda necessário.
+- Suíte automatizada do pacote recebido: 47 testes aprovados.
+- Novo teste de regressão para a rolagem vertical do catálogo: 1 teste aprovado.
+- Cache PWA r68, stylesheet do layout e inclusão nos recursos offline verificados.
+- A validação final em aparelhos Android e iPhone reais continua recomendada.

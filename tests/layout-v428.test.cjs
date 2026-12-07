@@ -6,7 +6,7 @@ test('4.3.28 loads the previously prepared game work and fixed-screen layer',()=
  const html=readApp('index.html');
  for(const f of ['game-experience.css','game-rework.css','elo-layout-v4.3.28.css']) assert.ok(html.includes(f),`missing stylesheet ${f}`);
  for(const f of ['game-experience.js','game-rework.js','elo-layout-v4.3.28.js']) assert.ok(html.includes(f),`missing script ${f}`);
- assert.match(readApp('version.js'),/4\.3\.28/);assert.match(readApp('sw.js'),/elo-official-4\.3\.28-r67/);
+ assert.match(readApp('version.js'),/4\.3\.28/);assert.match(readApp('sw.js'),/elo-official-4\.3\.28-r68/);
 });
 test('family card, memory sizing, touch painting and trail avatar fixes are present',()=>{
  const js=readApp('elo-layout-v4.3.28.js');

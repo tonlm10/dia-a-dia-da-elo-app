@@ -1,6 +1,6 @@
 Dia a Dia da Elo — leia-me
 ==========================
-Versão 4.3.27 • aplicativo infantil instalável (PWA), feito em HTML/CSS/JavaScript.
+Versão 4.3.28 (cache r68) • aplicativo infantil instalável (PWA), feito em HTML/CSS/JavaScript.
 
 Uso e privacidade
 - Perfis e progresso permanecem neste aparelho.
